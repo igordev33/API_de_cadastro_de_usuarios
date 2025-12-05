@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "API_de_cadastro_de_usuário",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
